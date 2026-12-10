@@ -1,76 +1,80 @@
-# Experiment 3: Staircase Wiring
+# EXP-3
 
-## Aim
+EXPT NO: 3 — STAIRCASE WIRING
 
-To control one lamp from two different locations using two SPDT (two-way) switches, and to compare direct and cross-connected traveller arrangements.
+AIM
 
-## Apparatus
+To control a lamp from two locations using two-way (SPDT) switches.
 
-| No. | Apparatus | Quantity |
-| ---: | --- | ---: |
-| 1 | SPDT two-way switches | 2 |
-| 2 | Lamp and compatible holder | 1 set |
-| 3 | Insulated conductors and connecting leads | As required |
-| 4 | Wiring board and conduit | 1 set |
-| 5 | Approved, protected training supply | 1 |
-| 6 | Continuity tester or multimeter | 1 |
+APPARATUS REQUIRED:
 
-Use components rated for the lab trainer. Keep the circuit isolated while making or changing connections. Energize it only after instructor inspection, on an approved training board, under supervision. Do not use this report as instructions for domestic mains wiring.
+1. Incandescent lamp — 40 W (example rating) — 1 No.
+2. Lamp holder — pendent type — 1 No.
+3. SPDT switch — 230 V, 6 A (example rating) — 2 Nos.
+4. Wires — 1/16 in (example size) — as required.
+5. P.V.C. pipe — 1/2 in (example size) — as required.
+6. Wooden board — 1 No.
+7. Round block — 1 No.
 
-## Theory
+The example component sizes and ratings must be checked against the actual lab equipment by the instructor. Keep the supply isolated while wiring; only test the circuit under qualified supervision.
 
-An SPDT switch has one common terminal (`C`) that connects to one of two traveller terminals (`T1` or `T2`). In staircase wiring, the phase conductor reaches the common terminal of switch S1. Two traveller wires connect S1 to S2. The common terminal of S2 feeds the lamp, and the other lamp terminal returns to neutral.
+The circuit, tabulation, and simulation screenshots below are from the [provided EXP-3 example repository](https://github.com/aathish-16/EXP-3). They are reference images from that example, not captures or measurements from this repository's own run.
 
-For this report, switch position `0` means its common is connected to `T1`; position `1` means it is connected to `T2`.
+Theory:
 
-- **Direct connection:** `T1` connects to `T1′`, and `T2` connects to `T2′`. The lamp is on when both switches select the same traveller: `Lamp = NOT (S1 XOR S2)`.
-- **Cross connection:** `T1` connects to `T2′`, and `T2` connects to `T1′`. The lamp is on when the switches select opposite travellers: `Lamp = S1 XOR S2`.
+- A two-way switch is placed near the lower end of the stairs, with the second switch near the upper end.
+- The lamp can be switched on or off from either location.
+- This arrangement is useful at stairways and rooms with two convenient switching locations.
+- Two SPDT switches are connected using traveller wires so either switch position can control the lamp.
 
-Either switch changes the lamp state when toggled, regardless of the other switch's position.
+PROCEDURE
 
-## Circuit diagrams
+- Place the accessories on the wiring board according to the circuit diagram, with the supply isolated.
+- Place the P.V.C. pipe and route the insulated wires through it.
+- Connect the phase conductor to the common terminal of SPDT switch 1.
+- Connect the traveller terminals of SPDT switch 1 to the corresponding terminals of SPDT switch 2 for the direct connection.
+- For the cross connection, cross the traveller wires between the two SPDT switches.
+- Connect the common terminal of SPDT switch 2 to one terminal of the lamp holder.
+- Connect the other lamp-holder terminal to neutral.
+- Have the instructor inspect the wiring before the supply is energized.
+- Under qualified supervision, test the lamp for the switch-position combinations.
 
-The diagrams show the traveller connections and one possible selected contact in each switch. The other contact is shown as the alternate position.
+Direct connection: CIRCUIT DIAGRAM:
 
-### A. Direct connection
+![Staircase wiring direct-connection circuit from the example](https://github.com/user-attachments/assets/e88be934-8bbc-439c-84a4-2c4ba7b56616)
 
-![Direct staircase wiring: T1 to T1 prime and T2 to T2 prime](diagrams/direct-connection.svg)
 
-### B. Cross connection
+Tabulation: 1
 
-![Cross staircase wiring: T1 to T2 prime and T2 to T1 prime](diagrams/cross-connection.svg)
+![Direct-connection truth table from the example](https://github.com/user-attachments/assets/56633132-fac0-4f91-bf0d-21dc91fb1b3c)
 
-## Procedure
 
-1. Isolate the training supply. Identify each switch's common and traveller terminals from its markings or with a continuity tester.
-2. Connect the phase feed to S1 common, the lamp feed to S2 common, and the lamp return to neutral, following the lab trainer's approved diagram.
-3. For the direct arrangement, connect the traveller pairs straight across (`T1–T1′`, `T2–T2′`).
-4. Have the instructor inspect the isolated circuit before testing. Under supervision, check all four switch-position combinations and record the lamp state.
-5. Isolate the supply again before changing any wire. Cross the traveller pairs (`T1–T2′`, `T2–T1′`).
-6. Have the instructor inspect the circuit again, then check and record all four switch-position combinations.
+Cross connection: CIRCUIT DIAGRAM:
 
-## Observations
+![Staircase wiring cross-connection circuit from the example](https://github.com/user-attachments/assets/cd3f4d60-849c-4db7-be1b-8372ffca3af9)
 
-### Tabulation 1: Direct connection
 
-| S1 position | S2 position | Expected lamp state |
-| ---: | ---: | --- |
-| 0 | 0 | ON |
-| 0 | 1 | OFF |
-| 1 | 0 | OFF |
-| 1 | 1 | ON |
+Tabulation: 2
 
-### Tabulation 2: Cross connection
+![Cross-connection truth table from the example](https://github.com/user-attachments/assets/03a8ac2b-b4bd-40e9-bdc9-a332b8b8c161)
 
-| S1 position | S2 position | Expected lamp state |
-| ---: | ---: | --- |
-| 0 | 0 | OFF |
-| 0 | 1 | ON |
-| 1 | 0 | ON |
-| 1 | 1 | OFF |
+![Additional cross-connection tabulation from the example](https://github.com/user-attachments/assets/dc041942-5b5f-4829-8778-535af8dba876)
 
-These tables show the expected circuit logic. If this experiment is performed physically, record the observed ON/OFF state for each row after the supervised test.
+## SIMULATION USING PROTEUS
 
-## Result
+The following Proteus screenshots are examples from the linked repository, not records of this repository's own simulation.
 
-The truth tables show that both direct and cross traveller arrangements let either switch change the lamp state from either location. The direct arrangement is ON for matching switch positions; the cross arrangement is ON for opposite positions.
+### Direct connection – simulation
+
+![Proteus direct-connection simulation from the example](https://github.com/user-attachments/assets/407cdfb4-b8a0-4880-b6c8-95f81c6a34d1)
+
+### Cross connection – simulation
+
+![Proteus cross-connection simulation from the example](https://github.com/user-attachments/assets/a6a5658c-54a6-4fec-a9f8-0f9b1d486784)
+
+
+RESULT:
+
+
+
+
