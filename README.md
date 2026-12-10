@@ -16,10 +16,6 @@ APPARATUS REQUIRED:
 6. Wooden board — 1 No.
 7. Round block — 1 No.
 
-The example component sizes and ratings must be checked against the actual lab equipment by the instructor. Keep the supply isolated while wiring; only test the circuit under qualified supervision.
-
-The circuit, tabulation, and simulation screenshots below are from the [provided EXP-3 example repository](https://github.com/aathish-16/EXP-3). They are reference images from that example, not captures or measurements from this repository's own run.
-
 Theory:
 
 - A two-way switch is placed near the lower end of the stairs, with the second switch near the upper end.
