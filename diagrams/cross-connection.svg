@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="430" viewBox="0 0 1080 430" role="img" aria-labelledby="title desc">
+  <title id="title">Cross staircase wiring</title>
+  <desc id="desc">Phase connects to the common terminal of switch one. Its travellers cross to opposite traveller terminals of switch two. Switch two common feeds the lamp, which returns to neutral.</desc>
+  <rect width="1080" height="430" rx="20" fill="#f8fafc"/>
+  <text x="540" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0f172a">Cross connection — crossed travellers</text>
+  <text x="468" y="76" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#475569">T1 → T2′ and T2 → T1′</text>
+  <rect x="155" y="110" width="190" height="215" rx="14" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+  <text x="250" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Switch S1</text>
+  <rect x="620" y="110" width="190" height="215" rx="14" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+  <text x="715" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Switch S2</text>
+  <line x1="70" y1="218" x2="185" y2="218" stroke="#b91c1c" stroke-width="4"/>
+  <circle cx="185" cy="218" r="7" fill="#b91c1c"/>
+  <text x="70" y="198" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#991b1b">Phase (L)</text>
+  <text x="195" y="224" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">C</text>
+  <circle cx="315" cy="175" r="6" fill="#2563eb"/><circle cx="315" cy="270" r="6" fill="#2563eb"/>
+  <text x="281" y="168" font-family="Arial,sans-serif" font-size="14" fill="#1e3a8a">T1</text>
+  <text x="281" y="294" font-family="Arial,sans-serif" font-size="14" fill="#1e3a8a">T2</text>
+  <line x1="185" y1="218" x2="315" y2="175" stroke="#334155" stroke-width="4"/>
+  <line x1="185" y1="218" x2="315" y2="270" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 7"/>
+  <circle cx="650" cy="175" r="6" fill="#2563eb"/><circle cx="650" cy="270" r="6" fill="#2563eb"/>
+  <text x="657" y="168" font-family="Arial,sans-serif" font-size="14" fill="#1e3a8a">T1′</text>
+  <text x="657" y="294" font-family="Arial,sans-serif" font-size="14" fill="#1e3a8a">T2′</text>
+  <text x="776" y="224" font-family="Arial,sans-serif" font-size="15" fill="#0f172a">C′</text>
+  <line x1="315" y1="175" x2="650" y2="270" stroke="#2563eb" stroke-width="4"/>
+  <line x1="315" y1="270" x2="650" y2="175" stroke="#ea580c" stroke-width="4"/>
+  <line x1="650" y1="175" x2="780" y2="218" stroke="#334155" stroke-width="4"/>
+  <line x1="650" y1="270" x2="780" y2="218" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 7"/>
+  <circle cx="780" cy="218" r="7" fill="#b91c1c"/>
+  <line x1="780" y1="218" x2="880" y2="218" stroke="#334155" stroke-width="4"/>
+  <circle cx="920" cy="218" r="35" fill="#fff" stroke="#334155" stroke-width="3"/>
+  <path d="M900 198l40 40m0-40l-40 40" stroke="#334155" stroke-width="3"/>
+  <text x="920" y="275" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#334155">Lamp</text>
+  <line x1="955" y1="218" x2="1020" y2="218" stroke="#2563eb" stroke-width="4"/>
+  <text x="1065" y="198" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">Neutral (N)</text>
+  <text x="540" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#475569">Crossing lines are separate traveller conductors, not a junction.</text>
+  <text x="540" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#991b1b">Conceptual training diagram — isolate supply and have the instructor verify connections.</text>
+</svg>
