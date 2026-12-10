@@ -75,6 +75,7 @@ The following Proteus screenshots are examples from the linked repository, not r
 
 RESULT:
 
+The supplied example demonstrates that both direct and cross staircase connections allow one lamp to be operated from two locations using two-way switches.
 
 
 
